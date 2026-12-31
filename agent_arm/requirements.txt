@@ -1,0 +1,7 @@
+# simulation (no robot needed)
+mujoco>=3.2
+numpy>=2.0
+opencv-python-headless>=4.10
+mcp>=2.0
+# real arm only: LeRobot with the Feetech motors, see https://github.com/huggingface/lerobot
+# pip install "lerobot[feetech]"

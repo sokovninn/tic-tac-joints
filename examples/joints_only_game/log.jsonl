@@ -1,0 +1,54 @@
+{"t": 1798718216.91, "tool": "look", "phase": "begin"}
+{"t": 1798718217.04, "tool": "look", "start": 1798718216.9098558}
+{"t": 1798718221.12, "tool": "move", "phase": "begin"}
+{"t": 1798718222.17, "tool": "move", "start": 1798718221.123478, "moving": 0.92, "waypoints": [{"shoulder_pan": 18.0}], "speed": 30.0, "status": "ok", "done": 1}
+{"t": 1798718227.58, "tool": "move", "phase": "begin"}
+{"t": 1798718229.49, "tool": "move", "start": 1798718227.580609, "moving": 1.79, "waypoints": [{"shoulder_pan": -25.0}], "speed": 30.0, "status": "ok", "done": 1}
+{"t": 1798718235.69, "tool": "move", "phase": "begin"}
+{"t": 1798718238.07, "tool": "move", "start": 1798718235.6860101, "moving": 2.25, "waypoints": [{"shoulder_lift": -20.0, "elbow_flex": 35.0, "wrist_flex": 42.0}], "speed": 20.0, "status": "ok", "done": 1}
+{"t": 1798718242.73, "tool": "move", "phase": "begin"}
+{"t": 1798718242.9, "tool": "move", "start": 1798718242.73269, "moving": 0.05, "waypoints": [{"shoulder_lift": 8.0, "elbow_flex": 13.0, "wrist_flex": 45.0, "shoulder_pan": -15.0}], "speed": 18.0, "status": "refused, nothing moved: the marker would be pushed too hard into the paper", "done": 0}
+{"t": 1798718244.92, "tool": "move", "phase": "begin"}
+{"t": 1798718247.03, "tool": "move", "start": 1798718244.9204502, "moving": 1.99, "waypoints": [{"shoulder_lift": 5.0, "elbow_flex": 8.0, "wrist_flex": 37.0, "shoulder_pan": -15.0}], "speed": 15.0, "status": "ok", "done": 1}
+{"t": 1798718249.74, "tool": "move", "phase": "begin"}
+{"t": 1798718250.69, "tool": "move", "start": 1798718249.738222, "moving": 0.83, "waypoints": [{"shoulder_pan": -7.0, "wrist_flex": 45.0}], "speed": 12.0, "status": "ok", "done": 1}
+{"t": 1798718253.32, "tool": "move", "phase": "begin"}
+{"t": 1798718254.19, "tool": "move", "start": 1798718253.3197346, "moving": 0.76, "waypoints": [{"shoulder_lift": 9.0, "wrist_flex": 50.0}], "speed": 8.0, "status": "ok", "done": 1}
+{"t": 1798718266.85, "tool": "move", "phase": "begin"}
+{"t": 1798718270.25, "tool": "move", "start": 1798718266.8551867, "moving": 3.31, "waypoints": [{"shoulder_lift": 5.0, "elbow_flex": 6.0, "wrist_flex": 48.0, "shoulder_pan": -7.0}, {"shoulder_pan": -7.0, "shoulder_lift": 13.0, "elbow_flex": -0.9, "wrist_flex": 50.0, "speed": 12.0}, {"shoulder_lift": 17.0, "speed": 5.0}, {"shoulder_pan": -3.0, "shoulder_lift": 11.0, "elbow_flex": 5.9, "speed": 6.0}], "speed": 30.0, "status": "ok", "done": 4}
+{"t": 1798718276.1, "tool": "move", "phase": "begin"}
+{"t": 1798718281.86, "tool": "move", "start": 1798718276.1000423, "moving": 5.65, "waypoints": [{"shoulder_lift": 9.0, "speed": 8.0}, {"shoulder_pan": -3.0, "shoulder_lift": 13.0, "elbow_flex": -0.9, "speed": 12.0}, {"shoulder_lift": 17.0, "speed": 5.0}, {"shoulder_pan": -7.0, "shoulder_lift": 11.0, "elbow_flex": 5.9, "speed": 6.0}, {"shoulder_lift": 3.0, "speed": 10.0}, {"shoulder_pan": -35.0, "shoulder_lift": -30.0, "elbow_flex": 25.0, "speed": 30.0}], "speed": 30.0, "status": "ok", "done": 6}
+{"t": 1798718283.56, "tool": "wait", "phase": "begin"}
+{"t": 1798718286.69, "tool": "wait", "start": 1798718283.5640783, "seconds": 3.0}
+{"t": 1798718288.15, "tool": "wait", "phase": "begin"}
+{"t": 1798718291.29, "tool": "wait", "start": 1798718288.1506035, "seconds": 3.0}
+{"t": 1798718291.3, "tool": "wait", "phase": "begin"}
+{"t": 1798718294.42, "tool": "wait", "start": 1798718291.2997136, "seconds": 3.0}
+{"t": 1798718294.43, "tool": "wait", "phase": "begin"}
+{"t": 1798718297.55, "tool": "wait", "start": 1798718294.4270113, "seconds": 3.0}
+{"t": 1798718312.71, "tool": "move", "phase": "begin"}
+{"t": 1798718323.21, "tool": "move", "start": 1798718312.7092807, "moving": 10.41, "waypoints": [{"shoulder_pan": -12.5, "shoulder_lift": -8.0, "elbow_flex": 14.0, "wrist_flex": 50.0}, {"shoulder_lift": 3.0, "elbow_flex": 10.0, "speed": 12.0}, {"shoulder_lift": 7.0, "speed": 5.0}, {"shoulder_pan": -8.5, "shoulder_lift": 1.0, "elbow_flex": 17.0, "speed": 6.0}, {"shoulder_lift": -7.0, "speed": 10.0}, {"shoulder_pan": -8.5, "shoulder_lift": 3.0, "elbow_flex": 10.0, "speed": 12.0}, {"shoulder_lift": 7.0, "speed": 5.0}, {"shoulder_pan": -12.5, "shoulder_lift": 1.0, "elbow_flex": 17.0, "speed": 6.0}, {"shoulder_lift": -7.0, "speed": 10.0}, {"shoulder_pan": -35.0, "shoulder_lift": -30.0, "elbow_flex": 25.0, "speed": 30.0}], "speed": 30.0, "status": "ok", "done": 10}
+{"t": 1798718324.95, "tool": "wait", "phase": "begin"}
+{"t": 1798718328.08, "tool": "wait", "start": 1798718324.9509625, "seconds": 3.0}
+{"t": 1798718328.09, "tool": "wait", "phase": "begin"}
+{"t": 1798718331.22, "tool": "wait", "start": 1798718328.089425, "seconds": 3.0}
+{"t": 1798718331.23, "tool": "wait", "phase": "begin"}
+{"t": 1798718334.34, "tool": "wait", "start": 1798718331.2282643, "seconds": 3.0}
+{"t": 1798718341.31, "tool": "move", "phase": "begin"}
+{"t": 1798718344.34, "tool": "move", "start": 1798718341.3128843, "moving": 2.93, "waypoints": [{"shoulder_pan": -12.3, "shoulder_lift": 10.0, "elbow_flex": -8.0, "wrist_flex": 50.0}, {"shoulder_lift": 22.0, "elbow_flex": -12.0, "speed": 10.0}, {"shoulder_lift": 26.0, "speed": 4.0}, {"shoulder_pan": -8.7, "shoulder_lift": 20.0, "elbow_flex": -5.0, "speed": 6.0}, {"shoulder_lift": 12.0, "speed": 10.0}, {"shoulder_pan": -8.7, "shoulder_lift": 22.0, "elbow_flex": -12.0, "speed": 10.0}, {"shoulder_lift": 26.0, "speed": 4.0}, {"shoulder_pan": -12.3, "shoulder_lift": 20.0, "elbow_flex": -5.0, "speed": 6.0}, {"shoulder_lift": 12.0, "speed": 10.0}, {"shoulder_pan": -35.0, "shoulder_lift": -30.0, "elbow_flex": 25.0, "speed": 30.0}], "speed": 30.0, "status": "refused, nothing moved: the marker would be pushed too hard into the paper", "done": 2}
+{"t": 1798718356.64, "tool": "move", "phase": "begin"}
+{"t": 1798718358.81, "tool": "move", "start": 1798718356.6410694, "moving": 2.07, "waypoints": [{"shoulder_lift": 14.0, "speed": 10.0}, {"shoulder_pan": -11.5, "shoulder_lift": 24.0, "elbow_flex": -15.0, "speed": 10.0}, {"shoulder_lift": 28.0, "speed": 4.0}, {"shoulder_pan": -7.5, "shoulder_lift": 22.0, "elbow_flex": -7.0, "speed": 6.0}, {"shoulder_lift": 15.0, "speed": 10.0}], "speed": 30.0, "status": "refused, nothing moved: the marker would be pushed too hard into the paper", "done": 2}
+{"t": 1798718364.44, "tool": "move", "phase": "begin"}
+{"t": 1798718368.88, "tool": "move", "start": 1798718364.4390528, "moving": 4.31, "waypoints": [{"shoulder_lift": 18.0, "speed": 8.0}, {"shoulder_pan": -12.0, "shoulder_lift": 27.0, "elbow_flex": -21.0, "speed": 10.0}, {"shoulder_lift": 31.0, "speed": 4.0}, {"shoulder_pan": -8.0, "shoulder_lift": 25.0, "elbow_flex": -14.0, "speed": 6.0}], "speed": 30.0, "status": "ok", "done": 4}
+{"t": 1798718371.95, "tool": "move", "phase": "begin"}
+{"t": 1798718378.94, "tool": "move", "start": 1798718371.9538555, "moving": 6.89, "waypoints": [{"shoulder_lift": 20.0, "speed": 8.0}, {"shoulder_pan": -8.0, "shoulder_lift": 27.0, "elbow_flex": -21.0, "speed": 10.0}, {"shoulder_lift": 31.0, "speed": 4.0}, {"shoulder_pan": -12.0, "shoulder_lift": 25.0, "elbow_flex": -14.0, "speed": 6.0}, {"shoulder_lift": 15.0, "speed": 10.0}, {"shoulder_pan": -35.0, "shoulder_lift": -30.0, "elbow_flex": 25.0, "speed": 30.0}], "speed": 30.0, "status": "ok", "done": 6}
+{"t": 1798718381.72, "tool": "wait", "phase": "begin"}
+{"t": 1798718384.84, "tool": "wait", "start": 1798718381.7193637, "seconds": 3.0}
+{"t": 1798718384.85, "tool": "wait", "phase": "begin"}
+{"t": 1798718387.97, "tool": "wait", "start": 1798718384.8477683, "seconds": 3.0}
+{"t": 1798718387.99, "tool": "wait", "phase": "begin"}
+{"t": 1798718391.1, "tool": "wait", "start": 1798718387.9865942, "seconds": 3.0}
+{"t": 1798718391.11, "tool": "wait", "phase": "begin"}
+{"t": 1798718394.21, "tool": "wait", "start": 1798718391.1111262, "seconds": 3.0}
+{"t": 1798718399.75, "tool": "move", "phase": "begin"}
+{"t": 1798718411.13, "tool": "move", "start": 1798718399.7493026, "moving": 11.27, "waypoints": [{"shoulder_pan": 1.5, "shoulder_lift": -8.0, "elbow_flex": 14.0, "wrist_flex": 50.0}, {"shoulder_lift": 3.0, "elbow_flex": 10.0, "speed": 12.0}, {"shoulder_lift": 7.0, "speed": 5.0}, {"shoulder_pan": 5.5, "shoulder_lift": 1.0, "elbow_flex": 17.0, "speed": 6.0}, {"shoulder_lift": -7.0, "speed": 10.0}, {"shoulder_pan": 5.5, "shoulder_lift": 3.0, "elbow_flex": 10.0, "speed": 12.0}, {"shoulder_lift": 7.0, "speed": 5.0}, {"shoulder_pan": 1.5, "shoulder_lift": 1.0, "elbow_flex": 17.0, "speed": 6.0}, {"shoulder_lift": -7.0, "speed": 10.0}, {"shoulder_pan": -35.0, "shoulder_lift": -30.0, "elbow_flex": 25.0, "speed": 30.0}], "speed": 30.0, "status": "ok", "done": 10}

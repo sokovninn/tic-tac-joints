@@ -1,0 +1,13 @@
+tic-tac-joints
+
+The code in this repository is under the MIT licence (LICENSE).
+
+The SO-101 arm description is third-party work from TheRobotStudio/SO-ARM100
+(https://github.com/TheRobotStudio/SO-ARM100), licensed under the Apache License 2.0
+(LICENSE-APACHE):
+
+  agent_arm/model/so101_new_calib.xml, joints_properties.xml, assets/   from upstream
+  agent_arm/model/so101_new_calib_camera.xml, scene.xml                 changed here: cameras, table, marker, objects
+  solver_arm/urdf/so101_new_calib.urdf                                  from upstream
+
+This project is not affiliated with Anthropic, Hugging Face or TheRobotStudio.

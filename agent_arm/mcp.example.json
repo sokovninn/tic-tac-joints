@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "agent-arm": {
+      "command": "python",
+      "args": [
+        "/absolute/path/to/tic-tac-joints/agent_arm/server.py"
+      ]
+    }
+  }
+}

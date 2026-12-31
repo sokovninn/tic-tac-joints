@@ -1,0 +1,17 @@
+{
+ "model": "claude-sonnet-5-6",
+ "game length, s": 199,
+ "Claude thinking and writing, s": 103,
+ "arm moving, s": 55,
+ "waiting for the person, s": 34,
+ "longest pause to think, s": 15,
+ "thinking tokens": 8345,
+ "tool calls": 27,
+ "pictures Claude looked at": 54,
+ "poses the arm went to": 50,
+ "marker travelled, m": 2.7,
+ "programs written": 0,
+ "lines of code written": 0,
+ "spoken lines": 8,
+ "API price (not charged on a plan), USD": 0.33
+}

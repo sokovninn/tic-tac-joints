@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "robot-drawing": {
+      "command": "python",
+      "args": [
+        "/absolute/path/to/tic-tac-joints/solver_arm/draw_server.py"
+      ]
+    }
+  }
+}

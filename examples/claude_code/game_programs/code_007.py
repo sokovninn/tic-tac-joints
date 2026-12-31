@@ -1,0 +1,7 @@
+import sys;sys.path.insert(0,'/work')
+q=arm.joints()
+arm.move({'shoulder_lift':q['shoulder_lift']-10},speed=15)
+code=open('/work/ox.py').read().replace("comp(arm,a,ZT+dz,off,4,5)","comp(arm,a,ZT+0.010,off,2,8)\n        comp(arm,a,ZT+dz,off,2,5)")
+open('/work/ox.py','w').write(code)
+exec(code)
+XX(arm,1,-1,h=0.011,dz=0.004);park(arm)

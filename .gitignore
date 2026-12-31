@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.mcp.json
+
+# made while running
+agent_arm/runs/
+agent_arm/work_real*/
+agent_arm/STOP
+agent_arm/pen.json
+solver_arm/runs/
+solver_arm/urdf/so101_kinematics_only.urdf
+
+# your own table: measure it, do not share it
+solver_arm/paper_calibration.json
